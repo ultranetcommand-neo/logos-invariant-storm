@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this research package separately from the original storm study."
+message: "Cite the working paper below for the analysis. The archived code and data are version 1.0.0."
 title: "Where Is Your Faith? Narrative Roles and Greek Isopsephy in Luke 8:23–25"
 type: dataset
 authors:
@@ -21,3 +21,14 @@ keywords:
   - narrative semantics
   - Logos Invariant Series
   - corpus linguistics
+preferred-citation:
+  type: report
+  title: "Where Is Your Faith? Narrative Roles and Greek Isopsephy in Luke 8:23-25"
+  authors:
+    - family-names: Gibson
+      given-names: Matthew Scott
+      orcid: "https://orcid.org/0009-0001-4167-201X"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25267103"
+  url: "https://doi.org/10.5281/zenodo.25267103"

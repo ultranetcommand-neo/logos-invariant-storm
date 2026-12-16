@@ -1,7 +1,11 @@
 # Where Is Your Faith?
 
 **Narrative Roles and Greek Isopsephy in Luke 8:23–25**  
-Logos Invariant Series · [Matthew Scott Gibson](https://orcid.org/0009-0001-4167-201X) · v1.0.0
+Logos Invariant Series · [Matthew Scott Gibson](https://orcid.org/0009-0001-4167-201X) · Analysis v1.0.0
+
+**Working paper DOI** · [10.5281/zenodo.25267103](https://doi.org/10.5281/zenodo.25267103)
+
+Gibson, Matthew Scott (2026). *Where Is Your Faith? Narrative Roles and Greek Isopsephy in Luke 8:23-25*. Logos Invariant Series, working paper, version 1.0. The [versioned analysis](https://github.com/ultranetcommand-neo/logos-invariant-storm/tree/v1.0.0) contains the data, reader judgments and code used in this paper.
 
 The disciples wake Jesus as a storm threatens their boat. After the wind and water subside, Jesus asks, **“Where is your faith?”** This follow-up to [the storm study](https://doi.org/10.5281/zenodo.25261592) asks how the Greek words for the danger, the place, the outcome and the subject of that question relate numerically.
 
