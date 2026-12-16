@@ -1,0 +1,140 @@
+{
+  "sha": "aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "books": [
+    {
+      "path": "61-Mt-morphgnt.txt",
+      "sha": "4745674bd63bf0bbec37b8b08f2c8f32b73266b4",
+      "size": 1188216
+    },
+    {
+      "path": "62-Mk-morphgnt.txt",
+      "sha": "d68222360b161cd6acba11746acfcb092b6af0c3",
+      "size": 742563
+    },
+    {
+      "path": "63-Lk-morphgnt.txt",
+      "sha": "474e65703c49ef3890fca4b24403434ab6df6457",
+      "size": 1265076
+    },
+    {
+      "path": "64-Jn-morphgnt.txt",
+      "sha": "c3dab42934edab531f7dc08b630be8181638bd61",
+      "size": 964787
+    },
+    {
+      "path": "65-Ac-morphgnt.txt",
+      "sha": "3aed8e1a1dd9d77b4c448a0893bd4ddee6eb6842",
+      "size": 1228900
+    },
+    {
+      "path": "66-Ro-morphgnt.txt",
+      "sha": "874480223c7f71bbc71f18d77ed3a6ad734561e1",
+      "size": 452306
+    },
+    {
+      "path": "67-1Co-morphgnt.txt",
+      "sha": "28dec6618da3a378f454b6c72776286855857920",
+      "size": 435113
+    },
+    {
+      "path": "68-2Co-morphgnt.txt",
+      "sha": "9beb35c77da5ffbcf56a8d7c0e9d6054452a0b43",
+      "size": 291615
+    },
+    {
+      "path": "69-Ga-morphgnt.txt",
+      "sha": "b6ba67c907b35700e32a8fa00c0b30328472a992",
+      "size": 145242
+    },
+    {
+      "path": "70-Eph-morphgnt.txt",
+      "sha": "c506f4c4933b0c202f07742ca54aad26ff5495bc",
+      "size": 156655
+    },
+    {
+      "path": "71-Php-morphgnt.txt",
+      "sha": "0dde9e397d8e0c8384eab85ca1f61b38b37a6272",
+      "size": 105215
+    },
+    {
+      "path": "72-Col-morphgnt.txt",
+      "sha": "8cdbc8e44370e7ffa2aa92419e2dd2ccaf40cdd2",
+      "size": 102848
+    },
+    {
+      "path": "73-1Th-morphgnt.txt",
+      "sha": "ced6898c215029bc8460c23d1b1600d3fd6f5243",
+      "size": 96313
+    },
+    {
+      "path": "74-2Th-morphgnt.txt",
+      "sha": "123860bf9b3a59ffe1dd7ae0fdeb7a0eddd5d080",
+      "size": 53237
+    },
+    {
+      "path": "75-1Ti-morphgnt.txt",
+      "sha": "b3a48cf39e72a1d5ab12e22dbfccf50d5273c450",
+      "size": 110719
+    },
+    {
+      "path": "76-2Ti-morphgnt.txt",
+      "sha": "9e8982318844d411c26cb29f88fbe2e44f733f6a",
+      "size": 83507
+    },
+    {
+      "path": "77-Tit-morphgnt.txt",
+      "sha": "20181fbb5729cc9fbd200b58241ac5e5612c2ec3",
+      "size": 46382
+    },
+    {
+      "path": "78-Phm-morphgnt.txt",
+      "sha": "a4a64fb468e0110aec98d94d707af8a5188419fd",
+      "size": 21103
+    },
+    {
+      "path": "79-Heb-morphgnt.txt",
+      "sha": "b6f41c7341e6b40dddf36eb7230f6ea2541cd879",
+      "size": 333352
+    },
+    {
+      "path": "80-Jas-morphgnt.txt",
+      "sha": "462cf055ed12eb98f050da2d2ddcf040212304af",
+      "size": 114622
+    },
+    {
+      "path": "81-1Pe-morphgnt.txt",
+      "sha": "5ac72702c9fba9872973d9ae477933ffd261caf7",
+      "size": 114392
+    },
+    {
+      "path": "82-2Pe-morphgnt.txt",
+      "sha": "e00185e04d19766df22734e7bce8342916f1d695",
+      "size": 75995
+    },
+    {
+      "path": "83-1Jn-morphgnt.txt",
+      "sha": "256ce436ae5bb07f405b8971b8355336dfe39e76",
+      "size": 130821
+    },
+    {
+      "path": "84-2Jn-morphgnt.txt",
+      "sha": "1dd4b1fd9bd6095ddbb6d9e178c193666fd43860",
+      "size": 15330
+    },
+    {
+      "path": "85-3Jn-morphgnt.txt",
+      "sha": "27a36b65129ba367a8ea92dc3507ef1a0cfee730",
+      "size": 14477
+    },
+    {
+      "path": "86-Jud-morphgnt.txt",
+      "sha": "c401f296d69d02a78d0266a976bdd72db95fb318",
+      "size": 31986
+    },
+    {
+      "path": "87-Re-morphgnt.txt",
+      "sha": "bf6fde5561b55eef837ae05067d270cdbc858c25",
+      "size": 616102
+    }
+  ]
+}

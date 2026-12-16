@@ -1,0 +1,676 @@
+{
+  "provenance": {
+    "PROTOCOL.md": "a0bf07db1451f10c9d6f989e4d46af54061f8c5b6ba3d5a3b9a96280b3a972b3",
+    "manifest.json": "945d5c3301297cb559d1692dd468cdabac90ba4db4156daece0dc5eb2dff9a4c",
+    "reader_A_screen.json": "529db571dc1a299ed75099dc0470b28379e37b9de0e4d458e23fa53160946089",
+    "reader_B_screen.json": "0fb0e40a773ca43e9cf11cf43bb2ccc5a31552ac496ed48fbefa88376f9b3e81",
+    "reader_A_labels.json": "22bd49d7542d66df99db23e55bbdb275b58e499520cac1a2ff2a31b9c78b7ee5",
+    "reader_B_labels.json": "8ef962ee26c837a75c43624472a086c478b46d95c202c950300a8e7f4c51968f"
+  },
+  "screen": {
+    "T": {
+      "pooled_occurrences": 2760,
+      "both": 27,
+      "either": 31,
+      "broad": 44,
+      "decisions_A_B": {
+        "no/no": 2716,
+        "no/uncertain": 1,
+        "uncertain/uncertain": 12,
+        "uncertain/yes": 2,
+        "yes/uncertain": 2,
+        "yes/yes": 27
+      }
+    },
+    "P": {
+      "pooled_occurrences": 796,
+      "both": 11,
+      "either": 11,
+      "broad": 29,
+      "decisions_A_B": {
+        "no/no": 767,
+        "no/uncertain": 2,
+        "uncertain/no": 2,
+        "uncertain/uncertain": 14,
+        "yes/yes": 11
+      }
+    },
+    "unique_candidates": 3331
+  },
+  "windows": {
+    "NT": {
+      "starts": 1479,
+      "hits": [
+        "Lk 8:23"
+      ]
+    },
+    "Gospels": {
+      "starts": 516,
+      "hits": [
+        "Lk 8:23"
+      ]
+    }
+  },
+  "samples": {
+    "NT_all": {
+      "occurrences": 13505,
+      "distinct": 7274,
+      "T": {
+        "matched": {
+          "matched_positives": [
+            2,
+            18
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number": 6,
+            "case_number_frequency": 12
+          },
+          "distinct_controls": 200,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          9,
+          7274
+        ],
+        "both": [
+          2,
+          18
+        ],
+        "either": [
+          2,
+          20
+        ],
+        "broad": [
+          2,
+          32
+        ],
+        "controls": [
+          7,
+          7242
+        ],
+        "screened_negative": [
+          2,
+          1637
+        ],
+        "outside_screen": [
+          5,
+          5605
+        ]
+      },
+      "P": {
+        "matched": {
+          "matched_positives": [
+            1,
+            11
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 11
+          },
+          "distinct_controls": 89,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          4,
+          7274
+        ],
+        "both": [
+          1,
+          11
+        ],
+        "either": [
+          1,
+          11
+        ],
+        "broad": [
+          1,
+          24
+        ],
+        "controls": [
+          3,
+          7250
+        ],
+        "screened_negative": [
+          2,
+          438
+        ],
+        "outside_screen": [
+          1,
+          6812
+        ]
+      },
+      "both": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          4
+        ],
+        "joint_spans": [
+          1,
+          1
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      },
+      "either": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          4
+        ],
+        "joint_spans": [
+          1,
+          1
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      },
+      "broad": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          7
+        ],
+        "joint_spans": [
+          1,
+          2
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      }
+    },
+    "NT_excluded": {
+      "occurrences": 13330,
+      "distinct": 7183,
+      "T": {
+        "matched": {
+          "matched_positives": [
+            0,
+            8
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 6,
+            "case_number": 2
+          },
+          "distinct_controls": 78,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          7,
+          7183
+        ],
+        "both": [
+          0,
+          8
+        ],
+        "either": [
+          0,
+          10
+        ],
+        "broad": [
+          0,
+          20
+        ],
+        "controls": [
+          7,
+          7163
+        ],
+        "screened_negative": [
+          2,
+          1577
+        ],
+        "outside_screen": [
+          5,
+          5586
+        ]
+      },
+      "P": {
+        "matched": {
+          "matched_positives": [
+            0,
+            9
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 9
+          },
+          "distinct_controls": 67,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          3,
+          7183
+        ],
+        "both": [
+          0,
+          9
+        ],
+        "either": [
+          0,
+          9
+        ],
+        "broad": [
+          0,
+          21
+        ],
+        "controls": [
+          3,
+          7162
+        ],
+        "screened_negative": [
+          2,
+          430
+        ],
+        "outside_screen": [
+          1,
+          6732
+        ]
+      },
+      "both": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      },
+      "either": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      },
+      "broad": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      }
+    },
+    "Gospels_all": {
+      "occurrences": 5111,
+      "distinct": 2572,
+      "T": {
+        "matched": {
+          "matched_positives": [
+            2,
+            14
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number": 5,
+            "case_number_frequency": 9
+          },
+          "distinct_controls": 151,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          2,
+          2572
+        ],
+        "both": [
+          2,
+          14
+        ],
+        "either": [
+          2,
+          16
+        ],
+        "broad": [
+          2,
+          23
+        ],
+        "controls": [
+          0,
+          2549
+        ],
+        "screened_negative": [
+          0,
+          512
+        ],
+        "outside_screen": [
+          0,
+          2037
+        ]
+      },
+      "P": {
+        "matched": {
+          "matched_positives": [
+            1,
+            4
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 4
+          },
+          "distinct_controls": 45,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          1,
+          2572
+        ],
+        "both": [
+          1,
+          4
+        ],
+        "either": [
+          1,
+          4
+        ],
+        "broad": [
+          1,
+          11
+        ],
+        "controls": [
+          0,
+          2561
+        ],
+        "screened_negative": [
+          0,
+          118
+        ],
+        "outside_screen": [
+          0,
+          2443
+        ]
+      },
+      "both": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          4
+        ],
+        "joint_spans": [
+          1,
+          1
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      },
+      "either": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          4
+        ],
+        "joint_spans": [
+          1,
+          1
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      },
+      "broad": {
+        "questions": [
+          1,
+          1
+        ],
+        "joint_occurrences": [
+          1,
+          7
+        ],
+        "joint_spans": [
+          1,
+          2
+        ],
+        "joint_with_question_spans": [
+          1,
+          1
+        ],
+        "cross_reflections": [
+          1,
+          1
+        ]
+      }
+    },
+    "Gospels_excluded": {
+      "occurrences": 4936,
+      "distinct": 2475,
+      "T": {
+        "matched": {
+          "matched_positives": [
+            0,
+            4
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 3,
+            "case_number": 1
+          },
+          "distinct_controls": 29,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          0,
+          2475
+        ],
+        "both": [
+          0,
+          4
+        ],
+        "either": [
+          0,
+          6
+        ],
+        "broad": [
+          0,
+          11
+        ],
+        "controls": [
+          0,
+          2464
+        ],
+        "screened_negative": [
+          0,
+          447
+        ],
+        "outside_screen": [
+          0,
+          2017
+        ]
+      },
+      "P": {
+        "matched": {
+          "matched_positives": [
+            0,
+            2
+          ],
+          "mean_control_fraction": 0.0,
+          "levels": {
+            "case_number_frequency": 2
+          },
+          "distinct_controls": 23,
+          "distinct_control_hits": 0
+        },
+        "all": [
+          0,
+          2475
+        ],
+        "both": [
+          0,
+          2
+        ],
+        "either": [
+          0,
+          2
+        ],
+        "broad": [
+          0,
+          8
+        ],
+        "controls": [
+          0,
+          2467
+        ],
+        "screened_negative": [
+          0,
+          109
+        ],
+        "outside_screen": [
+          0,
+          2358
+        ]
+      },
+      "both": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      },
+      "either": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      },
+      "broad": {
+        "questions": [
+          0,
+          0
+        ],
+        "joint_occurrences": [
+          0,
+          0
+        ],
+        "joint_spans": [
+          0,
+          0
+        ],
+        "joint_with_question_spans": [
+          0,
+          0
+        ],
+        "cross_reflections": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve exact bytes used by the original SHA-256 checks, including annotation JSON.
+audit/** -text

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+audit/source/
+audit/lexicon.tsv
+audit/pairs.tsv
+audit/verses.tsv
+audit/candidates.tsv
+audit/P.txt
+audit/T.txt

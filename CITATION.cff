@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this research package separately from the original storm study."
+title: "Where Is Your Faith? Narrative Roles and Greek Isopsephy in Luke 8:23–25"
+type: dataset
+authors:
+  - family-names: Gibson
+    given-names: Matthew Scott
+    orcid: "https://orcid.org/0009-0001-4167-201X"
+version: "1.0.0"
+repository-code: "https://github.com/ultranetcommand-neo/logos-invariant-storm"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+  - CC-BY-SA-3.0
+keywords:
+  - Greek isopsephy
+  - New Testament Greek
+  - Luke 8
+  - Synoptic Gospels
+  - Greek morphology
+  - narrative semantics
+  - Logos Invariant Series
+  - corpus linguistics

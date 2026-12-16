@@ -1,0 +1,7 @@
+Scope	Rule	FirstID	FirstPair	SecondID	SecondPair	CrossSum1	CrossSum2	Reflect494
+NT_all	both	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1
+NT_all	either	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1
+NT_all	broad	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1
+Gospels_all	both	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1
+Gospels_all	either	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1
+Gospels_all	broad	809	ἄνεμον / Ἰησοῦς	1588	λαῖλαψ / γαλήνη	988	988	1

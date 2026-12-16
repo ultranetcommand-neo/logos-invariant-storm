@@ -1,0 +1,19 @@
+ID	Reference	First	Second	Morph1	Morph2	Freq1	Freq2	Value1	Value2	Gap	Midpoint	Cycle	ExcludedSensitivity	T_A	T_B	P_A	P_B	Q_A	Q_B	Gap672	Mid494	ReaderA	ReaderB
+809	Mt 14:30–31	ἄνεμον	Ἰησοῦς	----ASM-	----NSM-	1	456	216	888	672	552.0	walking	1	yes	yes	outside	outside	0	0	1	0	The strong wind frightens Peter as he sinks. Jesus grabs him, then the wind ceases as they board.	Jesus takes hold of Peter when wind threatens him.
+1588	Mk 4:37–39	λαῖλαψ	γαλήνη	----NSF-	----NSF-	2	3	772	100	672	436.0	calming	1	yes	yes	outside	outside	0	0	1	0	Calm explicitly replaces the squall, wind and waves swamping the boat. The final question recalls the same wind.	The calm ends the storm in the boat scene.
+2846	Lk 8:23–24	λαῖλαψ	γαλήνη	----NSF-	----NSF-	2	3	772	100	672	436.0	calming	1	yes	yes	outside	outside	0	0	1	0	The squall, wind and surge of water cease and calm follows.	Calm follows the rebuke of the storm, wind and surging water.
+2856	Lk 8:23–25	λίμνην	πίστις	----ASF-	----NSF-	8	36	188	800	612	494.0	calming	1	no	no	yes	yes	1	1	0	1	The squall strikes the lake where they are sailing. Jesus asks where their faith is using the noun πίστις.	On the lake Jesus asks the disciples where their faith is.
+7710	Ac 27:16–17	νησίον	Σύρτιν	----ASN-	----ASF-	1	1	388	1060	672	724.0		0	no	no	outside	outside	0	0	1	0		
+7789	Ac 27:30–32	ναυτῶν	σκάφης	----GPM-	----GSF-	1	2	1601	929	672	1265.0		0	outside	outside	outside	outside	0	0	1	0		
+8333	Ro 11:6–7	χάριτι	Ἰσραήλ	----DSF-	----NSM-	23	68	1021	349	672	685.0		0	outside	outside	no	no	0	0	1	0		
+8381	Ro 12:1	σώματα	θυσίαν	----APN-	----ASF-	10	11	1342	670	672	1006.0		0	no	no	outside	outside	0	0	1	0		
+9081	2Co 2:4–5	ἀγάπην	μέρους	----ASF-	----GSN-	33	12	143	815	672	479.0		0	outside	outside	no	no	0	0	1	0		
+10026	1Th 2:3–5	πλάνης	μάρτυς	----GSF-	----NSM-	6	8	369	1041	672	705.0		0	outside	outside	outside	outside	0	0	1	0		
+10082	1Th 4:3–4	θέλημα	σκεῦος	----NSN-	----ASN-	40	12	93	895	802	494.0		0	outside	outside	no	no	0	0	0	1		
+10637	Phm 1:9–10	ἀγάπην	τέκνου	----ASF-	----GSN-	33	2	143	845	702	494.0		0	outside	outside	outside	outside	0	0	0	1		
+11492	2Pe 1:15–16	ἔξοδον	μύθοις	----ASF-	----DPM-	2	3	259	729	470	494.0		0	no	no	no	no	0	0	0	1		
+12268	Rev 4:9	θρόνῳ	αἰώνων	----DSM-	----GPM-	9	28	1039	1711	672	1375.0		0	outside	outside	outside	outside	0	0	1	0		
+12271	Rev 4:9–10	θρόνῳ	αἰώνων	----DSM-	----GPM-	9	28	1039	1711	672	1375.0		0	outside	outside	outside	outside	0	0	1	0		
+12359	Rev 5:13	θρόνῳ	αἰώνων	----DSM-	----GPM-	9	28	1039	1711	672	1375.0		0	outside	outside	outside	outside	0	0	1	0		
+12434	Rev 7:10–12	θρόνῳ	αἰώνων	----DSM-	----GPM-	9	28	1039	1711	672	1375.0		0	outside	outside	outside	outside	0	0	1	0		
+13171	Rev 19:3–4	αἰώνων	θρόνῳ	----GPM-	----DSM-	28	9	1711	1039	672	1375.0		0	outside	outside	outside	outside	0	0	1	0		
