@@ -5,7 +5,9 @@ import json,hashlib
 from itertools import combinations
 from pathlib import Path
 def dump(name,x):
-    (m.ROOT/name).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    # Match the archived results.json on every platform, including Linux.
+    with (m.ROOT / name).open("w", encoding="utf8", newline="\r\n") as output:
+        output.write(json.dumps(x, ensure_ascii=False, indent=2) + "\n")
 def digest(path):
     return hashlib.sha256((m.ROOT/path).read_bytes()).hexdigest()
 data=[s.read(w,'labels') for w in 'AB']
